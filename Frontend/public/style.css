@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins";
+}
+
+.App {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.App h1 {
+  margin-bottom: 1em;
+}
+.App form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.Dashboard {
+  display: grid;
+  grid-template-columns: 15% 85%;
+}
+.Dashboard .left-nav {
+  width: 100%;
+  height: calc(100vh - 2em);
+  background-color: blue;
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+  padding-left: 0;
+  color: white;
+}
+.Dashboard .left-nav h2 {
+  font-size: 1.2em;
+  padding-left: 1em;
+}
+.Dashboard .left-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.Dashboard .left-nav ul li {
+  height: 1em;
+  padding: 1em;
+  position: relative;
+  width: calc(100% - 1em);
+  cursor: pointer;
+}
+.Dashboard .left-nav ul li:hover {
+  background-color: aqua;
+}
+.Dashboard .left-nav .logged-user {
+  padding-left: 1em;
+  display: flex;
+  align-items: center;
+}
+.Dashboard .left-nav .logged-user img {
+  height: 2.5em;
+}
+.Dashboard .left-nav .logged-user p {
+  padding-left: 0.3em;
+  margin: 0.1em;
+}
+.Dashboard .left-nav .logged-user p:nth-of-type(2) {
+  font-size: smaller;
+}
+.Dashboard .left-nav .logged-user {
+  position: relative;
+  top: 60%;
+  height: 2em;
+}
+.Dashboard .right {
+  padding-left: 3em;
+}
+.Dashboard .right input, .Dashboard .right select {
+  border-radius: 1em;
+  padding: 0.5em;
+  border: 1px solid black;
+  margin-right: 1em;
+}
+.Dashboard .right input:nth-of-type(1) {
+  width: 25em;
+}
+.Dashboard .right table {
+  margin-top: 2em;
+  border: 1px solid black;
+  font-size: 14px;
+  width: 90%;
+}
+.Dashboard .right table th, .Dashboard .right table td {
+  width: 10%;
+  border: 1px solid black;
+  text-align: center;
+}
+.Dashboard .right table thead {
+  background-color: beige;
+}
+.Dashboard .top-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 95%;
+}
+.Dashboard .logout img {
+  height: 1.5em;
+}
+.Dashboard .logout {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+  align-items: center;
+  left: 60%;
+  bottom: 5em;
+  cursor: pointer;
+}
+
+.Input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  gap: 4em;
+}
+.Input p {
+  font-weight: 500;
+  position: relative;
+  width: 10%;
+}
+.Input input {
+  border-radius: 2em;
+  border: 1px solid black;
+  width: 15em;
+  height: 3em;
+  padding-left: 1em;
+  font-size: 16px;
+}
+.Input {
+  margin-bottom: 1em;
+}
+
+/*# sourceMappingURL=style.css.map */

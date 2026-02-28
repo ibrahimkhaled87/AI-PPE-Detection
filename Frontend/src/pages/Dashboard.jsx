@@ -1,6 +1,8 @@
 import React, {useState, useEffect} from "react";
 import { useNavigate } from 'react-router-dom';
 
+const uploads_path = "http://localhost:5000/uploads/";
+
 
 function Dashboard() {
     const navigate = useNavigate();
@@ -14,13 +16,20 @@ function Dashboard() {
         }
     }, [navigate]);
 
+    //Fetch incident_log from Backend
+    const [backendData, setBackendData] = useState(); 
+    useEffect(() => {
+        fetch("/incident_log").then(response => response.json()).then(data => {
+            setBackendData(data)
+        });
+    })
+
 
     const logout = async (e) => {
         localStorage.removeItem("token");
         navigate("/");
     }
-
-
+    
     return <div className="Dashboard">
         <div className="left-nav">
             <h2>AI-Powered PPE<br /> Safety Detection</h2>
@@ -64,6 +73,7 @@ function Dashboard() {
                     </tr>
                 </thead>
                 <tbody>
+                    {/* Map from db */}
                     <tr>
                         <td>26-02-2025</td>
                         <td>img</td>
@@ -73,6 +83,17 @@ function Dashboard() {
                         <td>High</td>
                         <td>Pending Review</td>
                     </tr>
+                    {typeof(backendData) === 'undefined' ? <p>loading...</p> : backendData.map((index) =>
+                        <tr>
+                            <td>{index.datestamp}</td>
+                            <td><img src={uploads_path+index.preview+'.jpg'} alt="" /></td>
+                            <td>{index.zone}</td>
+                            <td>{index.violation}</td>
+                            <td>{index.confidence}</td>
+                            <td>{index.severity}</td>
+                            <td>{index.status}</td>
+                        </tr>
+                    )}
                 </tbody>
             </table>
         </div>

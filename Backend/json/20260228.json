@@ -1,0 +1,29 @@
+[
+    {
+        "datestamp": 20260228,
+        "preview": "img1",
+        "zone": "Zone 2",
+        "violation": "Vest",
+        "confidence": "42",
+        "severity": "High",
+        "status": "Pending Review"
+    },
+    {
+        "datestamp": 20260228,
+        "preview": "img2",
+        "zone": "Zone 3",
+        "violation": "Helmet",
+        "confidence": "20",
+        "severity": "Medium",
+        "status": "Pending Review"
+    },
+    {
+        "datestamp": 20260228,
+        "preview": "img3",
+        "zone": "Zone 4",
+        "violation": "Gloves",
+        "confidence": "87",
+        "severity": "Low",
+        "status": "Done"
+    }
+]
